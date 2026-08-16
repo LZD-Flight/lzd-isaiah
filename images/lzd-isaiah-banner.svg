@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="683" viewBox="0 0 2048 683" role="img" aria-labelledby="title desc">
+  <title id="title">LZD-Isaiah — AI Flight Control System</title>
+  <desc id="desc">LZD-Isaiah logo with a quadcopter and cyan-to-violet circuit trails on a midnight-blue background.</desc>
+  <defs>
+    <radialGradient id="background" cx="50%" cy="48%" r="72%">
+      <stop offset="0" stop-color="#06122d"/>
+      <stop offset="0.62" stop-color="#020b21"/>
+      <stop offset="1" stop-color="#010718"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00e6f5"/>
+      <stop offset="0.48" stop-color="#11baf5"/>
+      <stop offset="1" stop-color="#9450ff"/>
+    </linearGradient>
+    <linearGradient id="subtitle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d8f2"/>
+      <stop offset="0.55" stop-color="#278cf2"/>
+      <stop offset="1" stop-color="#9151ff"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.72" stop-color="#f4f5fb"/>
+      <stop offset="1" stop-color="#b9c4dd"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000718" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <rect width="2048" height="683" fill="url(#background)"/>
+
+  <!-- Circuit trails -->
+  <g fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M96 360H251l31-25h139"/>
+    <path d="M151 322h118l34 25h131"/>
+    <path d="M221 289h70l28 24h126"/>
+    <path d="M173 384h104l28-26h130"/>
+    <path d="M215 429h71l29-29h121"/>
+    <path d="M166 403h83l35-27h143"/>
+  </g>
+  <g fill="url(#accent)" filter="url(#glow)">
+    <circle cx="96" cy="360" r="8"/><circle cx="151" cy="322" r="8"/>
+    <circle cx="221" cy="289" r="8"/><circle cx="173" cy="384" r="8"/>
+    <circle cx="215" cy="429" r="8"/><circle cx="166" cy="403" r="8"/>
+  </g>
+  <path d="M209 348c72-7 132-23 202-53-28 28-55 45-89 59 42 3 80 9 119 21-76 4-149-4-232-27Z" fill="url(#accent)" opacity=".9"/>
+  <path d="M225 383c70-4 139-15 207-35-45 28-91 44-150 52Z" fill="url(#accent)" opacity=".72"/>
+
+  <!-- Rotor rings -->
+  <g fill="none" stroke="url(#accent)" stroke-width="14" stroke-linecap="round" filter="url(#glow)">
+    <path d="M314 228c0-24 47-43 105-43s111 19 111 43c0 8-6 15-15 21 4-20-38-36-91-36-51 0-92 15-92 34 0 9 9 17 25 23-27-8-43-23-43-42Z"/>
+    <path d="M619 260c0-20 37-37 83-37 47 0 84 17 84 37 0 12-13 22-33 29 8-6 13-13 13-20 0-15-29-27-64-27-36 0-65 12-65 27 0 4 2 8 6 12-15-6-24-13-24-21Z"/>
+    <path d="M329 447c0-24 47-44 105-44 57 0 104 20 104 44 0 24-47 43-104 43-58 0-105-19-105-43Zm21 0c0 14 37 26 84 26 46 0 83-12 83-26 0-15-37-27-83-27-47 0-84 12-84 27Z"/>
+    <path d="M646 445c0-20 35-37 78-37s78 17 78 37c0 21-35 37-78 37s-78-16-78-37Zm20 0c0 11 26 20 58 20s58-9 58-20-26-20-58-20-58 9-58 20Z"/>
+  </g>
+
+  <!-- Quadcopter body -->
+  <g fill="url(#body)" stroke="#d8e1f2" stroke-width="2" stroke-linejoin="round" filter="url(#softShadow)">
+    <path d="M434 251 583 337l-24 35-139-106Z"/>
+    <path d="M695 278 584 365l-24-29 126-71Z"/>
+    <path d="m448 421 125-82 27 31-141 70Z"/>
+    <path d="m713 423-129-58 19-34 120 72Z"/>
+    <path d="M478 327c41-11 78-14 112-7 34 7 70 22 110 47-10 31-35 43-72 36l-70-16-73 4c-29-2-48-15-57-39 17-10 34-18 50-25Z"/>
+  </g>
+  <g fill="#f7f8fc" stroke="#bcc8df" stroke-width="2">
+    <path d="M423 223h27v41h-27Z"/><ellipse cx="436.5" cy="223" rx="13.5" ry="6" fill="#03dff2" stroke="none"/>
+    <path d="M681 247h23v35h-23Z"/><ellipse cx="692.5" cy="247" rx="11.5" ry="5" fill="#03dff2" stroke="none"/>
+    <path d="M435 418h27v38h-27Z"/><ellipse cx="448.5" cy="418" rx="13.5" ry="5.5" fill="#9252ff" stroke="none"/>
+    <path d="M704 419h25v36h-25Z"/><ellipse cx="716.5" cy="419" rx="12.5" ry="5" fill="#9252ff" stroke="none"/>
+  </g>
+  <path d="M652 350c16 2 26 14 25 28-1 15-13 25-28 23-13-2-22-12-22-25 0-9 4-17 11-22-1 4-2 8-1 12 2 9 10 15 19 13 9-1 15-10 13-19-1-6-5-10-10-13 8-1 14 0 19 3Z" fill="#03102b"/>
+  <circle cx="651" cy="371" r="9" fill="#03dff2"/>
+
+  <!-- Wordmark. Text remains editable; convert to outlines in a vector editor if needed. -->
+  <text x="872" y="380" fill="#ffffff" font-family="Eurostile, 'Bank Gothic', 'Arial Black', Arial, sans-serif" font-size="166" font-weight="700" letter-spacing="-7">LZD-Isaiah</text>
+  <g fill="none" stroke="url(#subtitle)" stroke-width="5" stroke-linecap="square">
+    <path d="M882 439h119"/><path d="M1814 439h133"/>
+  </g>
+  <text x="1035" y="455" fill="url(#subtitle)" font-family="Eurostile, 'Bank Gothic', Arial, sans-serif" font-size="51" font-weight="400" letter-spacing="7">AI Flight Control System</text>
+</svg>

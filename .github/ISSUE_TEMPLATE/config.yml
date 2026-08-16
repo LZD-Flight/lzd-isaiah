@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Upstream Betaflight support
+    url: https://github.com/betaflight/betaflight
+    about: Use upstream support only after reproducing the issue on official Betaflight firmware.
+  - name: Flight safety warning
+    url: https://github.com/betaflight/betaflight/wiki
+    about: Remove propellers and follow established bench-testing practices before reporting.

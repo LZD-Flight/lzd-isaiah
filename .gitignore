@@ -1,0 +1,84 @@
+# Operating-system and editor metadata
+.DS_Store
+**/.DS_Store
+*~
+*.uvopt
+*.dep
+*.bak
+*.uvgui.*
+*.swp
+*.save
+.project
+.settings
+.cproject
+.idea/
+/.vscode/
+/.vs/
+
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Compiler, linker and test output
+*.o
+*.a
+*.d
+*.elf
+*.map
+*.lst
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+/obj/
+/build/
+/cmake-build-*/
+/compile_commands.json
+
+# Downloaded SDK/toolchain caches. Recreate with `make arm_sdk_install`.
+/downloads/
+/tools/
+
+# Local patches and generated configuration
+patches/
+startup_stm32f10x_md_gcc.s
+
+# script-generated files
+docs/Manual.pdf
+README.pdf
+
+# local changes only
+mk/local.mk
+
+# artefacts for VisualGDB (running in Visual Studio)
+mcu.mak
+mcu.mak.old
+stm32.mak
+
+# eclipse launch configurations
+/support/eclipse
+
+# ozone launch configurations
+/support/ozone
+
+# local scripts
+/support/scripts
+
+# artefacts for CLion
+/CMakeLists.txt
+
+.vagrant
+ubuntu*.log
+
+# EEPROM image file (created by SITL)
+eeprom.bin
+
+# config used for building targets
+/src/config

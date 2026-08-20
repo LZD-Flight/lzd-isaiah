@@ -10,13 +10,13 @@
 </p>
 
 # LZD-Isaiah
-
+ 
 LZD-Isaiah 是一个面向 AI 伴飞计算机与 FPV 飞行实验的开源飞控系统。首个版本基于 Betaflight 4.5.2，增加了独立的 Companion Link、CTBR（collective thrust + body rates）控制通道、IMU/飞控状态遥测、心跳监控、输入约束与控制权安全撤销机制。
 
 LZD-Isaiah is an experimental open-source flight-control system for AI companion computers and FPV research. Version 1.0.0 is derived from Betaflight 4.5.2 and adds a dedicated companion link, CTBR control, telemetry, heartbeats, input validation, and fail-safe authority revocation.
 
 > [!WARNING]
-> 本项目处于实验阶段。错误配置、协议异常或软件缺陷可能导致失控、财产损失或人身伤害。首次测试必须拆除桨叶，在限飞测试场地逐步验证，并始终保留人工接管与独立失控保护。严禁用于载人、武器或违法用途。
+> 本项目处于实验阶段。错误配置、协议异常或软件缺陷可能导致失控、财产损失或人身伤害。首次测试必须拆除桨叶，在限飞测试场地逐步验证，并始终保留人工接管与独立失控保护。严禁用于载人、武器或违法用途。 
 
 ## 版本信息
 
